@@ -4,7 +4,7 @@ A Spring Boot application that integrates with the Perplexity AI API to provide 
 
 ## Description
 
-Perplexity Search is a Spring Boot application that leverages the Perplexity AI API to perform sophisticated web searches. Built with Spring AI's MCP Server integration, it provides a robust interface for making search queries and handling responses in a JSON format. The service is designed to be used as a tool within a larger AI-powered application, offering seamless integration with Spring AI's tooling system.
+SearcherAI is a MCP Server based on Spring Boot that leverages the Perplexity AI API to perform sophisticated web searches. Built with Spring AI's MCP Server integration, it provides a robust interface for making search queries and handling responses in a JSON format. The service is designed to be used as a tool within a larger AI-powered application, offering seamless integration with Spring AI's tooling system.
 
 ## Features
 
