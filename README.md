@@ -218,8 +218,3 @@ The service can be used with various LLM providers that support function calling
 - Local LLMs (through compatible frameworks)
 
 Make sure to adjust the MCP configuration based on your specific LLM's requirements for tool/function calling.
-
-### Example Response
-
-The service returns search results in JSON format. A successful response will contain the search results from the Perplexity AI API.
-```
